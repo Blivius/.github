@@ -10,7 +10,6 @@ Infrastructure for enterprise AI agents. We build open-source runtimes with writ
 | --- | --- | --- |
 | [**Dispach**](https://github.com/blivius/dispach) | Apache-2.0 self-hosted runtime for persistent AI agents over HTTP, with isolated SQLite FTS5 memory, policy-gated tools, a write-time containment floor, human approval gates, and detached streams. | [Site](https://dispach.blivius.com) · [Docs](https://dispach.blivius.com/docs) · [Benchmarks](https://dispach.blivius.com/docs/runtime/benchmarks) |
 | [**Dispach Plugins**](https://github.com/blivius/dispach-plugins) | Official Apache-2.0 Dispach plugin and agent skills to set up, run, and call Dispach agents. | [Source](https://github.com/blivius/dispach-plugins) |
-| [**TydBase**](https://github.com/blivius/tydbase) | Safe database access and governed MCP control plane for AI coding agents. Scoped, masked reads; writes pause for row-diff approval; every query is audited. | [Site](https://tydbase.blivius.com) |
 | [**Renpet**](https://github.com/blivius/renpet) | Apache-2.0 local, read-only terminal app that turns Claude Code, Codex, and Antigravity session logs into hours. | [Source](https://github.com/blivius/renpet) |
 
 ### Install Dispach
